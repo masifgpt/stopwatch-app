@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>Modern Stopwatch</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+
+  <!-- Background Blur -->
+  <div class="bg-blur blur-1"></div>
+  <div class="bg-blur blur-2"></div>
+
+  <!-- Header -->
+  <header class="header">
+
+    <nav class="navbar">
+
+      <div class="logo">
+        <h2>TimeTrack</h2>
+      </div>
+
+      <button
+        id="themeToggle"
+        class="theme-btn"
+        aria-label="Toggle Theme"
+      >
+        🌙
+      </button>
+
+    </nav>
+
+  </header>
+
+  <!-- Main -->
+  <main class="container">
+
+    <!-- Stopwatch Card -->
+    <section class="stopwatch-card">
+
+      <div class="top-content">
+
+        <p class="live-text">
+          ● Precision Timer
+        </p>
+
+        <h1>
+          Modern Stopwatch
+        </h1>
+
+        <p class="subtitle">
+          Professional Responsive Stopwatch UI
+        </p>
+
+      </div>
+
+      <!-- Timer -->
+      <div class="timer-wrapper">
+
+        <h2 id="display">
+          00:00:00
+        </h2>
+
+        <p class="milliseconds" id="milliseconds">
+          000
+        </p>
+
+      </div>
+
+      <!-- Buttons -->
+      <div class="controls">
+
+        <button
+          id="startBtn"
+          class="btn primary-btn"
+        >
+          Start
+        </button>
+
+        <button
+          id="pauseBtn"
+          class="btn secondary-btn"
+        >
+          Pause
+        </button>
+
+        <button
+          id="resetBtn"
+          class="btn danger-btn"
+        >
+          Reset
+        </button>
+
+        <button
+          id="lapBtn"
+          class="btn lap-btn"
+        >
+          Lap
+        </button>
+
+      </div>
+
+      <!-- Stats -->
+      <div class="stats-grid">
+
+        <div class="stat-card">
+
+          <h3>Status</h3>
+
+          <p id="statusText">
+            Stopped
+          </p>
+
+        </div>
+
+        <div class="stat-card">
+
+          <h3>Total Laps</h3>
+
+          <p id="lapCounter">
+            0
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- Lap List -->
+      <div class="laps-container">
+
+        <div class="lap-header">
+
+          <h3>Lap Records</h3>
+
+          <button
+            id="clearLaps"
+            class="clear-laps-btn"
+          >
+            Clear Laps
+          </button>
+
+        </div>
+
+        <ul id="lapsList" class="laps-list"></ul>
+
+        <!-- Empty State -->
+        <div
+          class="empty-state"
+          id="emptyState"
+        >
+
+          <div class="empty-icon">
+            ⏱️
+          </div>
+
+          <h3>No Laps Recorded</h3>
+
+          <p>
+            Start the stopwatch and save lap times.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+
+    <p>
+      Designed & Developed with ❤️ using HTML, CSS & JavaScript
+    </p>
+
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
