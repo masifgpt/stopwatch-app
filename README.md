@@ -46,9 +46,6 @@ stopwatch-app/
 
 ---
 
-## 🌐 Live Demo
-
-Add your deployed link here:
-
+## 🌐 Live Dem
 ```bash
-https://your-live-demo-link.com
+https://stopwatch-app-two-self.vercel.app/
